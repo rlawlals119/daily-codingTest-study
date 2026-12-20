@@ -1,4 +1,4 @@
-package donguk.프로그래머스.동욱문제집.복습;
+package donguk.프로그래머스.동욱문제집.복습.주차1;
 
 public class 일이사나라의숫자 {
     static class Solution{

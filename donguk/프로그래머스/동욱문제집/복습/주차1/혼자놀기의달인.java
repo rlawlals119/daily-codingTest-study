@@ -1,4 +1,4 @@
-package donguk.프로그래머스.동욱문제집.복습;
+package donguk.프로그래머스.동욱문제집.복습.주차1;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
